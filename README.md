@@ -1,4 +1,4 @@
-# @venore/plugin-novels
+# @venore/plugin-branchline
 
 Plugin do Venore Docks para graphic novels interativas: cada cena é uma lâmina (imagem) com
 parágrafos estilo livro, e as escolhas do leitor ramificam a história.
@@ -197,16 +197,15 @@ nova ao avançar. Apagar a obra apaga o áudio; despublicar mantém. API: `@veno
 
 ## Desenvolvimento
 
-O core deriva a chave do plugin do **nome do pacote** (`@venore/plugin-novels` → `novels`) e
-procura `novelsManifest`, `novelsRouteTable` e `novelsContributions`
-(`scripts/gen-plugin-registry.ts`). A chave do manifesto, as permissions (`novels.works.manage`,
-`novels.tags.manage`),
-o admin (`/admin/novels`) e o schema Postgres (`novels`, tracking em `novels_migrations`) seguem a
-mesma chave — renomear o pacote exige renomear tudo isso junto.
+O pacote se chama `@venore/plugin-branchline` (nome visível "Branchline"), mas a **key** continua `novels`,
+declarada em `"venore": { "key": "novels" }` no `package.json`. O core lê essa key e procura `novelsManifest`,
+`novelsRouteTable` e `novelsContributions` (`scripts/gen-plugin-registry.ts`). A chave do manifesto, as permissions
+(`novels.works.manage`, `novels.tags.manage`), o admin (`/admin/novels`) e o schema Postgres (`novels`, tracking em
+`novels_migrations`) seguem a key — trocar a key exige migrar tudo isso junto; trocar só o nome do pacote não.
 
-Mesmo fluxo dos outros plugins: instalar como dependência `@venore/plugin-novels` no checkout do
-core e rodar `npm run typecheck` e `npm run test:plugins` (usa o repo-irmão `../venore-plugin-novels`
+Mesmo fluxo dos outros plugins: instalar como dependência `@venore/plugin-branchline` no checkout do
+core e rodar `npm run typecheck` e `npm run test:plugins` (usa o repo-irmão `../venore-plugin-branchline`
 quando existe). O `*.integration.test.ts` precisa de `TEST_DATABASE_URL` e não entra em nenhuma
 config do core (a de integração só inclui `src/**`); rodar com uma config local que inclua
-`../venore-plugin-novels/**/*.integration.test.ts`. Migrations em `migrations/` (schema `novels`),
+`../venore-plugin-branchline/**/*.integration.test.ts`. Migrations em `migrations/` (schema `novels`),
 geradas com `drizzle-kit generate` a partir de `database/schema/index.ts`.

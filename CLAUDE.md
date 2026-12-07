@@ -1,7 +1,7 @@
-# @venore/plugin-novels — instruções para o Claude
+# @venore/plugin-branchline — instruções para o Claude
 
 Plugin do [Venore Docks](https://github.com/venore-docks/venore-docks), instalado no core como dependência git
-(`@venore/plugin-novels`). Este repo não roda sozinho: build, lint, typecheck e testes rodam **a partir do core**.
+(`@venore/plugin-branchline`). Este repo não roda sozinho: build, lint, typecheck e testes rodam **a partir do core**.
 
 ## Regras de arquitetura
 
@@ -20,10 +20,10 @@ Com o core clonado em `../venore-docks`:
 
 ```bash
 cd ../venore-docks
-npm pkg set "dependencies.@venore/plugin-novels=file:../venore-plugin-novels"   # não commitar
+npm pkg set "dependencies.@venore/plugin-branchline=file:../venore-plugin-branchline"   # não commitar
 npm install --no-audit --no-fund --loglevel=error
 npm run gen:registries:strict && npm run typecheck
-npm run test:plugins -- --reporter=dot   # roda ../venore-plugin-novels/**/*.test.ts quando o clone existe
+npm run test:plugins -- --reporter=dot   # roda ../venore-plugin-branchline/**/*.test.ts quando o clone existe
 git checkout package.json package-lock.json                                   # desfaz o file:
 ```
 

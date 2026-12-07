@@ -5,8 +5,8 @@ import type { PluginManifest } from "@venore/plugin-sdk";
 export const novelsManifest: PluginManifest = {
   manifestVersion: "1.0.0",
   key: "novels",
-  name: "Graphic Novels",
-  version: "0.16.0",
+  name: "Branchline",
+  version: "0.17.0",
   description: "Graphic novels interativas e jogáveis: leitura webtoon, escolhas ramificadas, sistema de RPG por módulos (recursos, atributos, dados, itens, combate) e editor em grafo.",
   compatibility: { coreVersion: ">=2.3.0 <3.0.0" },
   // Schema próprio (novels), aplicado no install; default de migrationsSchema
@@ -20,7 +20,7 @@ export const novelsManifest: PluginManifest = {
   navigation: [
     {
       key: "novels.works",
-      label: "Graphic Novels",
+      label: "Branchline",
       href: "/admin/novels",
       icon: "book-open",
       groupKey: "plugins",
@@ -59,5 +59,5 @@ export const novelsManifest: PluginManifest = {
       description: "\"O Farol\": dois capítulos, escolhas com variável e quatro finais, em português e inglês (sem imagens).",
     },
   ],
-  blocks: [{ key: "novels.work.list", label: "Graphic Novels — Vitrine de obras" }],
+  blocks: [{ key: "novels.work.list", label: "Branchline — Vitrine de obras" }],
 };

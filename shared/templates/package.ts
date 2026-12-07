@@ -5,7 +5,7 @@ import { creatureFieldsError, GAME_LIMITS, isGameKey, itemFieldsError, sanitizeC
 import { validateVariableDefinitions } from "../story-validation";
 import { sanitizeVariable } from "../variables";
 
-// Pacote de modelo de sistema (como os plugins: um arquivo que se importa no Graphic Novels). Dentro
+// Pacote de modelo de sistema (como os plugins: um arquivo que se importa no Branchline). Dentro
 // do pacote, item e criatura são referenciados pela chave; na obra, pelo id. Cena não viaja no
 // pacote (cada obra tem as suas): gatilho "ao zerar → cena" volta vazio para o autor escolher.
 
@@ -86,7 +86,7 @@ export function parsePackage(raw: unknown): ParsedPackage {
       return { ok: false, message: "O arquivo não é um JSON válido." };
     }
   }
-  if (!isObject(value) || value.format !== TEMPLATE_FORMAT) return { ok: false, message: "Esse arquivo não é um modelo de sistema do Graphic Novels." };
+  if (!isObject(value) || value.format !== TEMPLATE_FORMAT) return { ok: false, message: "Esse arquivo não é um modelo de sistema do Branchline." };
   if (value.version !== 1) return { ok: false, message: "Versão de modelo que esta instalação ainda não conhece." };
   const key = typeof value.key === "string" ? value.key.trim() : "";
   if (!isGameKey(key)) return { ok: false, message: "Chave do modelo inválida (letras minúsculas, números e _)." };

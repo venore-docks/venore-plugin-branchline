@@ -31,7 +31,7 @@ export default async function NovelsAdminPage() {
   return (
     <div className="space-y-8">
       <AdminPageHeader
-        title="Graphic Novels"
+        title="Branchline"
         description="Histórias para ler e histórias jogáveis: cenas em blocos, escolhas que ramificam e finais."
         actions={
           <>

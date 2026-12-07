@@ -1,7 +1,10 @@
 {
-  "name": "@venore/plugin-novels",
-  "version": "0.16.0",
-  "description": "Graphic novels interativas: leitura webtoon, escolhas ramificadas e editor em grafo (plugin do Venore Docks).",
+  "name": "@venore/plugin-branchline",
+  "version": "0.17.0",
+  "venore": {
+    "key": "novels"
+  },
+  "description": "Branchline: graphic novels interativas: leitura webtoon, escolhas ramificadas e editor em grafo (plugin do Venore Docks).",
   "private": true,
   "type": "module",
   "exports": {

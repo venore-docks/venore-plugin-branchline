@@ -229,7 +229,7 @@ export function HistoryDialog({ ctx, state, text, locale, open, onOpenChange, st
 }
 
 // Desempenho do leitor com conta na obra: jornadas concluídas, quanto explorou, finais e as
-// conquistas (as do Graphic Novels e as que o autor definiu).
+// conquistas (as do Branchline e as que o autor definiu).
 export function ReaderAchievementsPanel({ ctx, stats, text, strings }: { ctx: GameContext; stats: ReaderStats; text: Text; strings: ReaderStrings }) {
   const story = ctx.story;
   const totals = totalsOf(story);

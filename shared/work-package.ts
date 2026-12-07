@@ -140,7 +140,7 @@ export function planWorkImport(raw: unknown, newId: () => string): WorkImportPla
       return { ok: false, errors: ["O arquivo não é um JSON válido."] };
     }
   }
-  if (!isObject(value) || value.format !== WORK_PACKAGE_FORMAT) return { ok: false, errors: ["Esse arquivo não é uma obra do Graphic Novels (format: venore-novels-work)."] };
+  if (!isObject(value) || value.format !== WORK_PACKAGE_FORMAT) return { ok: false, errors: ["Esse arquivo não é uma obra do Branchline (format: venore-novels-work)."] };
   if (value.version !== 1) return { ok: false, errors: ["Versão de pacote que esta instalação ainda não conhece."] };
 
   const errors: string[] = [];

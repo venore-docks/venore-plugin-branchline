@@ -72,7 +72,7 @@ export type AdminActionState = { error: string | null };
 // Resultado das actions chamadas direto pelo client (sem <form>).
 export type DirectActionResult = { ok: true; id?: string } | { ok: false; error: string };
 
-const PLUGIN_DISABLED_ERROR = "O plugin Graphic Novels está desabilitado.";
+const PLUGIN_DISABLED_ERROR = "O plugin Branchline está desabilitado.";
 
 async function pluginDisabled(): Promise<boolean> {
   return !(await isPluginActive(PLUGIN_KEY));

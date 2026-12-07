@@ -38,7 +38,7 @@ export function TagPicker({
   if (groups.length === 0) {
     return (
       <p className={cn("rounded-lg border border-dashed border-border p-4 text-sm text-muted-foreground", className)}>
-        O catálogo de tags está vazio. Quem cuida do catálogo cadastra os grupos em Graphic Novels → Tags.
+        O catálogo de tags está vazio. Quem cuida do catálogo cadastra os grupos em Branchline → Tags.
       </p>
     );
   }

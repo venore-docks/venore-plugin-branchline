@@ -5,7 +5,7 @@ import { listSystemTemplates } from "../../index";
 import { SYSTEMS_PERMISSION } from "../../shared/constants";
 import { SystemsAdmin } from "./systems-admin";
 
-// Graphic Novels → Modelos de jogo: os modelos que vêm com o plugin e os importados (pacotes JSON,
+// Branchline → Modelos de jogo: os modelos que vêm com o plugin e os importados (pacotes JSON,
 // como os plugins). Permissão própria (novels.systems.manage).
 export default async function NovelsSystemsPage() {
   const gate = await getPluginAdminPageData("novels");

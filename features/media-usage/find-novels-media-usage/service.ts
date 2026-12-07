@@ -16,19 +16,19 @@ export async function findNovelsMediaUsage(mediaId: string): Promise<FindNovelsM
   return [
     ...covers.map((work) => ({
       consumerKey: "novels",
-      consumerLabel: "Graphic Novels",
+      consumerLabel: "Branchline",
       label: `Capa de "${pickText(work.title, work.defaultLocale, work.defaultLocale)}"`,
       href: adminWorkPath(work.id),
     })),
     ...sceneImages.map((row) => ({
       consumerKey: "novels",
-      consumerLabel: "Graphic Novels",
+      consumerLabel: "Branchline",
       label: `Cena "${row.sceneLabel || "sem nome"}" do capítulo ${row.chapterPosition} de "${workTitle(row)}"`,
       href: adminChapterPath(row.workId, row.chapterId),
     })),
     ...portraits.map((row) => ({
       consumerKey: "novels",
-      consumerLabel: "Graphic Novels",
+      consumerLabel: "Branchline",
       label: `Retrato de "${pickText(row.name, row.defaultLocale, row.defaultLocale)}" no elenco de "${workTitle(row)}"`,
       href: adminWorkTabPath(row.workId, "elenco"),
     })),

@@ -64,7 +64,7 @@ export type VariableEffect = {
 };
 
 // ------------------------------------------------------------------ catálogo de tags (0.9.0)
-// Tags são dados cadastrados no admin (Graphic Novels → Tags), em grupos. O código só conhece a
+// Tags são dados cadastrados no admin (Branchline → Tags), em grupos. O código só conhece a
 // forma do grupo (categoria, uma ou várias, obrigatório, aceita tag livre), nunca um gênero ou uma
 // origem de produção.
 

@@ -14,7 +14,7 @@ import type {
 } from "./types";
 import { validateTagGroupInput, validateTagInput } from "./validation";
 
-// Catálogo de tags (Graphic Novels → Tags): permissão própria, separada de escrever obras.
+// Catálogo de tags (Branchline → Tags): permissão própria, separada de escrever obras.
 async function authorize() {
   return authorizeActor(TAGS_PERMISSION);
 }

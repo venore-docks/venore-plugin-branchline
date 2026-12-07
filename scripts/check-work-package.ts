@@ -1,6 +1,6 @@
 // Confere um pacote de obra (examples/*.json): formato, validador de publicação e o simulador
 // jogando com cada estratégia. Uso (a partir do core, que tem tsx):
-//   npx tsx ../venore-plugin-novels/scripts/check-work-package.ts ../venore-plugin-novels/examples/x.json [partidas]
+//   npx tsx ../venore-plugin-branchline/scripts/check-work-package.ts ../venore-plugin-branchline/examples/x.json [partidas]
 import { readFileSync } from "node:fs";
 import { storyForEngine } from "../shared/build-story";
 import { createContext } from "../shared/engine/context";

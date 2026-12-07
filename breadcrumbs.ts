@@ -9,7 +9,7 @@ import { pickText } from "./shared/localized-text";
 const queries = () => import("./shared/cached-queries");
 
 export const novelsBreadcrumbSegments: BreadcrumbSegmentDefinition[] = [
-  staticBreadcrumbSegment({ key: "novels.public", segments: ["novels"], label: "Graphic Novels" }),
+  staticBreadcrumbSegment({ key: "novels.public", segments: ["novels"], label: "Branchline" }),
   dynamicBreadcrumbSegment({
     key: "novels.public.work",
     segments: ["novels", ":workSlug"],
@@ -19,7 +19,7 @@ export const novelsBreadcrumbSegments: BreadcrumbSegmentDefinition[] = [
       return result.success ? pickText(result.data.work.title, result.data.work.defaultLocale, result.data.work.defaultLocale) : null;
     },
   }),
-  staticBreadcrumbSegment({ key: "novels.admin", segments: ["admin", "novels"], label: "Graphic Novels" }),
+  staticBreadcrumbSegment({ key: "novels.admin", segments: ["admin", "novels"], label: "Branchline" }),
   staticBreadcrumbSegment({ key: "novels.admin.new", segments: ["admin", "novels", "new"], label: "Nova obra" }),
   staticBreadcrumbSegment({ key: "novels.admin.import", segments: ["admin", "novels", "import"], label: "Importar obra" }),
   staticBreadcrumbSegment({ key: "novels.admin.tags", segments: ["admin", "novels", "tags"], label: "Tags" }),

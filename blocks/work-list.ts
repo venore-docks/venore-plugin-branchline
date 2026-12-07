@@ -2,7 +2,7 @@ import type { BlockDefinition } from "@venore/plugin-sdk/cms";
 
 export const workListBlockDefinition: BlockDefinition = {
   key: "novels.work.list",
-  label: "Graphic Novels — Vitrine de obras",
+  label: "Branchline — Vitrine de obras",
   category: "novels",
   structure: "leaf",
   allowedInRoot: true,

@@ -3,7 +3,7 @@ import { AdminAccessDenied, AdminPageHeader } from "@venore/plugin-sdk/ui";
 import { getTagCatalog } from "../../index";
 import { TagsAdmin } from "./tags-admin";
 
-// Graphic Novels → Tags: o catálogo inteiro (grupos, tags, tags livres dos autores e os textos dos
+// Branchline → Tags: o catálogo inteiro (grupos, tags, tags livres dos autores e os textos dos
 // selos calculados). Permissão própria (novels.tags.manage), conferida pelo handler.
 export default async function NovelsTagsPage() {
   const gate = await getPluginAdminPageData("novels");
